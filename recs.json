@@ -1,0 +1,124 @@
+[
+  {
+    "name": "Default",
+    "description": "funzione default hard-coded per raccogliere oggetto e portarlo nel contenitore",
+    "rec": [
+      {
+        "joint": "joint1_front",
+        "start_value": 102,
+        "end_value": 116
+      },
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "joint2_front",
+        "start_value": 92,
+        "end_value": 230
+      },
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "grab",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "pliers_close",
+        "start_value": 4,
+        "end_value": 4
+      },
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "joint2_back",
+        "start_value": 228,
+        "end_value": 0
+      },
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "joint1_back",
+        "start_value": 114,
+        "end_value": 4
+      },
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "grab",
+        "start_value": "",
+        "end_value": ""
+      }
+    ]
+  },
+  {
+    "name": "wsds",
+    "description": "asd",
+    "rec": [
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "joint1_front",
+        "start_value": 102,
+        "end_value": 116
+      },
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "joint2_back",
+        "start_value": 88,
+        "end_value": 68
+      },
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "pliers_close",
+        "start_value": 4,
+        "end_value": 52
+      },
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      },
+      {
+        "joint": "pliers_open",
+        "start_value": 48,
+        "end_value": 28
+      },
+      {
+        "joint": "arm_stop",
+        "start_value": "",
+        "end_value": ""
+      }
+    ]
+  }
+]

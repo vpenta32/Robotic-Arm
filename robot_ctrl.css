@@ -1,0 +1,53 @@
+.control-btn-car {
+    width: 80px;
+    height: 80px;
+    margin: 5px;
+    user-select: none; /* Prevent text selection during button press */
+    -webkit-user-select: none;
+    -webkit-touch-callout: none; /* Prevent long-press menu on iOS */
+}
+
+.control-btn-arm {
+    width: 80px;
+    height: 80px;
+    margin: 5px;
+    user-select: none; /* Prevent text selection during button press */
+    -webkit-user-select: none;
+    -webkit-touch-callout: none; /* Prevent long-press menu on iOS */
+}
+
+.mode-btn {
+    width: 150px;
+    margin: 5px;
+}
+
+.connection-status {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.connected {
+    background-color: #28a745;
+}
+
+.disconnected {
+    background-color: #dc3545;
+}
+
+/* Prevent pull-to-refresh on mobile */
+body {    
+    overscroll-behavior-y: contain;
+}
+
+/* Prevent button highlight on mobile */
+.control-btn:active {
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;
+}
+
+.control-btn.btn-danger:active {
+    background-color: #dc3545 !important;
+    border-color: #dc3545 !important;
+}
